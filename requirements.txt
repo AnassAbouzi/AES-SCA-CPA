@@ -1,0 +1,11 @@
+# Core numerical / plotting
+numpy>=2
+matplotlib>=3.8
+scipy>=1.11
+
+# Notebook runner
+jupyterlab>=4
+
+# Side-channel tooling (eShard)
+estraces>=1.10
+scared>=1.2.8
